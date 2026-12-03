@@ -206,6 +206,6 @@ Licensed under the [GNU General Public License v2.0](https://www.gnu.org/license
 
 ## Credits
 
-Developed and maintained by the  
-**Benjamin Klemencic, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)**  
-👉 [https://github.com/wp-ai/wp-ai](https://github.com/wp-ai/wp-ai)
+Developed and maintained by Benjamin Klemencic  
+https://github.com/thenickless/wizdom
+👉 [https://github.com/thenickless/wizdom](https://github.com/thenickless/wizdom)
