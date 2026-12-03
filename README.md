@@ -208,4 +208,3 @@ Licensed under the [GNU General Public License v2.0](https://www.gnu.org/license
 
 Developed and maintained by Benjamin Klemencic  
 https://github.com/thenickless/wizdom
-👉 [https://github.com/thenickless/wizdom](https://github.com/thenickless/wizdom)
